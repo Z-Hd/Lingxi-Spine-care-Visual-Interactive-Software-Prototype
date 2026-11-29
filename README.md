@@ -1,10 +1,17 @@
-# Lingxi Spine Care Visual Interactive Software Prototype
+# TINAVI Spine Navigation & Robot-Assisted Planning System
+
+## 演示视频
 
 <div align="center">
-  <img src="assets/ppt-images/slide_01.png" width="720" alt="Project overview" />
+  <video controls width="960" preload="metadata" playsinline>
+    <source src="https://github.com/Z-Hd/Lingxi-Spine-care-Visual-Interactive-Software-Prototype/releases/download/v1.0.0/%E8%A7%86%E9%A2%911.mp4" type="video/mp4">
+    您的浏览器不支持视频播放器。
+  </video>
 </div>
 
-一个面向脊柱介入治疗场景的可视化交互软件原型，融合了医学影像显示、路径规划、椎体选择、手术导航和机器人控制辅助等功能，适合用于脊柱外科/医学影像研究和原型演示。
+> 下载地址：<https://github.com/Z-Hd/Lingxi-Spine-care-Visual-Interactive-Software-Prototype/releases/download/v1.0.0/%E8%A7%86%E9%A2%911.mp4>
+
+一个面向脊柱介入治疗场景的医学影像交互与导航原型系统，聚焦于影像浏览、路径规划、夹持/导航定位和机器人辅助控制的协同设计，适合用于临床辅助演示、科研验证和后续产品原型迭代。
 
 ## 项目简介
 

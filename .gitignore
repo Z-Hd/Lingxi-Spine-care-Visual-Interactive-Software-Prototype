@@ -65,3 +65,10 @@ Thumbs.db
 
 # Keep NiftyReg source, ignore local NiftyReg build/install outputs
 NiftyReg/install/
+
+# Large demo video assets are hosted in GitHub Releases
+assets/*.mp4
+
+# Local vendor/reference materials are intentionally kept out of the public repo
+doc/机械臂软件资料/
+doc/机械臂软件资料/**
